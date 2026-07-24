@@ -2,7 +2,7 @@
 
 Welcome to this appliance troubleshooting repository focused on common LG appliance problems, maintenance guidance, and basic repair information for homeowners and technicians.
 
-This project is designed to help users better understand appliance warning signs, error codes, and performance issues that commonly affect modern household appliances.
+This https://appliancerepairsiouxfalls.us/ project is designed to help users better understand appliance warning signs, error codes, and performance issues that commonly affect modern household appliances.
 
 ---
 
